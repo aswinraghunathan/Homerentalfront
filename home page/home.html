@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Find Your Home Here</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+</head>
+<body>
+  <div class="main-container">
+    <div class="left-panel">
+      <h1 class="title">FIND YOUR HOME HERE</h1>
+
+      <!-- Location Dropdown -->
+      <div class="InputContainer">
+        <select class="input" id="locationDropdown">
+          <option disabled selected>Location</option>
+          <option value="13.0422,80.2336">T. Nagar</option>
+          <option value="12.9794,80.2210">Velachery</option>
+          <option value="13.0878,80.2124">Anna Nagar</option>
+          <option value="13.0067,80.2627">Adyar</option>
+          <option value="12.9246,80.1278">Tambaram</option>
+          <option value="13.0334,80.2691">Mylapore</option>
+          <option value="13.0085,80.2206">Guindy</option>
+          <option value="13.0342,80.1572">Porur</option>
+          <option value="13.0507,80.2125">Vadapalani</option>
+          <option value="12.9634,80.2447">Thoraipakkam</option>
+        </select>
+      </div>
+
+      <!-- Search Button -->
+      <button class="button" onclick="flyToLocation()">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="none" class="svg-icon">
+          <g stroke-width="1.5" stroke-linecap="round" stroke="#5d41de">
+            <circle r="2.5" cy="10" cx="10"></circle>
+            <path fill-rule="evenodd" d="M8.39 2.8c.54-1.51 2.68-1.51 3.22 0 .34.95 1.43 1.4 2.34.97 1.45-.69 2.97.82 2.28 2.28-.43.91.02 2 .97 2.34 1.51.54 1.51 2.68 0 3.22-.95.34-1.4 1.43-.97 2.34.69 1.45-.82 2.97-2.28 2.28-.91-.43-2 .02-2.34.97-.54 1.51-2.68 1.51-3.22 0-.34-.95-1.43-1.4-2.34-.97-1.45.69-2.97-.82-2.28-2.28.43-.91-.02-2-.97-2.34-1.51-.54-1.51-2.68 0-3.22.95-.34 1.4-1.43.97-2.34-.69-1.45.82-2.97 2.28-2.28.91.43 2-.02 2.34-.97z" clip-rule="evenodd"/>
+          </g>
+        </svg>
+        <span class="lable">Search</span>
+      </button>
+    </div>
+
+    <!-- Real Interactive Map -->
+    <div id="map"></div>
+  </div>
+
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
